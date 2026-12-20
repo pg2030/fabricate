@@ -120,6 +120,11 @@ anyways you also might be wondering why there is no driver circuit or fpc connec
 
 screen research still ongoing
 
+**edit** sanity check is done! 
+thanks to kj101dis and evil jp
+they verified my schematic and said it was good
+shoutout to them
+
 ![](https://fabricate.hackclub-assets.com/c377b4d4128a8b4b077a1152018fa03d5832f46dc926c1bdd6f4ccb615e404de/image-png/image.png)
 
 **Total time spent: 2h 30m**
