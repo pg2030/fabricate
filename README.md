@@ -4,10 +4,15 @@ The goal for this project is to get a fairly accurate e ink smartwatch that look
 And also teach myself electronics along the way!
 
 -features-
+
 e ink display
+
 extremely accurate timekeeping w/ TCXO
+
 wifi
+
 bluetooth
+
 temperature sensor w/ TCXO
 
 
