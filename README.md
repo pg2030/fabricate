@@ -3,7 +3,7 @@ This will be a simple but accurate e ink smartwatch.
 The goal for this project is to get a fairly accurate e ink smartwatch that looks cool!
 And also teach myself electronics along the way!
 
--features-
+---------------------features----------------------
 
 e ink display
 
@@ -15,6 +15,7 @@ bluetooth
 
 temperature sensor w/ TCXO
 
+---------------------------------------------------
 
 credit where credit is due: thanks to the lightink smartwatch! https://hackaday.io/project/205564-lightink I got a LOT of inspiration from this, and it
 helped me so much through the entire design process.
