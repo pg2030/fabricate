@@ -9,7 +9,7 @@ extremely accurate timekeeping w/ TCXO
 wifi
 bluetooth
 temperature sensor w/ TCXO
--------------------
+
 
 credit where credit is due: thanks to the lightink smartwatch! https://hackaday.io/project/205564-lightink I got a LOT of inspiration from this, and it
 helped me so much through the entire design process.
