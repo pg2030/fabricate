@@ -3,7 +3,8 @@ This will be a simple but accurate e ink smartwatch.
 The goal for this project is to get a fairly accurate e ink smartwatch that looks cool!
 And also teach myself electronics along the way!
 
----------------------features----------------------
+--------------------------------------------------------------------------
+**FEATURES**
 
 e ink display
 
