@@ -3,7 +3,7 @@ title: "Clock"
 github: "https://github.com/pg2030/fabricate"
 description: "My parents wont let me buy a watch so i wanted to build one."
 created_at: "2026-10-01"
-total_time: "13h 48m"
+total_time: "17h 18m"
 ---
 
 # December 3, 2026: worked on designing the pcb
@@ -128,3 +128,22 @@ shoutout to them
 ![](https://fabricate.hackclub-assets.com/c377b4d4128a8b4b077a1152018fa03d5832f46dc926c1bdd6f4ccb615e404de/image-png/image.png)
 
 **Total time spent: 2h 30m**
+
+# December 20, 2026: erc done and finalized some pcb stuff and created gh repo :)
+<!-- fabricate:entry 7141 -->
+
+We got no errors on the ERC!! BUT also, turns out there were issues with the schematic, not ERC stuff though. nothing too major. for starters. i had forgotten to ground vbat. im not going to use a backup battery for the ds3231sn, because that would take up way too much space. but the datasheet says ground that pin if you are not using it, and that is what i forgot to do. i also connected the sqw/int to the esp32 because that is how i will wake it up to update the sceen in deep sleep mode.
+
+
+
+![](https://fabricate.hackclub-assets.com/4259856616433f31e71e4f89e4e0e03f2f3a35e80d7b297868938a2584dd8643/image-png/image.png)
+
+![](https://fabricate.hackclub-assets.com/db10cf1af77a4b3b36ea22d43cc68d384f666a9ea463ff328dc229120dbd6f86/image-png/image.png)
+
+![](https://fabricate.hackclub-assets.com/ea40d8193f70896b925deacecd9fd2ec5d0ed2cc5284b8f7b609f0a66a175420/image-png/image.png)
+
+
+
+before vs after for schematic
+
+**Total time spent: 3h 30m**
