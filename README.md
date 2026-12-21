@@ -31,3 +31,13 @@ However, it has one interesting feature that the lightink does not.
 
 it will display temperature, since my rtc, the ds3231sn, is a TCXO, which means it compensates for temperature inflicted fluctuations on the crystal oscillator.
 We can use this as a temperature sensor and display the time to the e ink display.
+
+
+--------------------------------------------------------------------------------
+**AI USE**
+
+Ai disclaimer.
+
+I am a beginner at electronics, so I use Claude to help me understand concepts that I can't wrap my head around. I use it to explain things to me
+
+But the core hardware is selected by me. the schematic is done by me. the pcb will be routed and designed by me. and the firmware will be written by me. AI might explain to me some of the general concepts behind these things. But it will never do it for me, it will never REPLACE me. i do not believe in that
