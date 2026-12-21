@@ -134,6 +134,8 @@ shoutout to them
 
 We got no errors on the ERC!! BUT also, turns out there were issues with the schematic, not ERC stuff though. nothing too major. for starters. i had forgotten to ground vbat. im not going to use a backup battery for the ds3231sn, because that would take up way too much space. but the datasheet says ground that pin if you are not using it, and that is what i forgot to do. i also connected the sqw/int to the esp32 because that is how i will wake it up to update the sceen in deep sleep mode.
 
+next is headers for the screen
+
 
 
 ![](https://fabricate.hackclub-assets.com/4259856616433f31e71e4f89e4e0e03f2f3a35e80d7b297868938a2584dd8643/image-png/image.png)
