@@ -144,8 +144,9 @@ next is headers for the screen
 
 ![](https://fabricate.hackclub-assets.com/ea40d8193f70896b925deacecd9fd2ec5d0ed2cc5284b8f7b609f0a66a175420/image-png/image.png)
 
+![](https://fabricate.hackclub-assets.com/4189423f7196b4e6553df3f7ab756df248c1306a609a5c8dbf370a7683eeadc0/image-png/image.png)
 
-
+**edit** added pads to the schematic for the spi lines
 before vs after for schematic
 
 **Total time spent: 3h 30m**
